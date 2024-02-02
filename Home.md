@@ -1,4 +1,4 @@
-Welcome to the CHaserLua wiki!
+## Welcome to the CHaserLua wiki!
 
 > [!NOTE]
 > 日本語版Wikiもご用意しております。 [こちら](ホーム)よりどうぞ。  
