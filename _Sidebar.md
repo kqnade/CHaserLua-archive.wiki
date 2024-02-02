@@ -1,7 +1,7 @@
 ## Global Wiki Pages
-- [HOME](./home)
-- [Install](./inst)
+- [Home](Home)
+- [Install](Install)
 
 ## JP Wiki Pages
-- [ホーム](./ja-home)
-- [インストール](./ja-inst)
+- [ホーム](ホーム)
+- [インストール](インストール)
