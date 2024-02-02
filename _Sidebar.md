@@ -1,6 +1,6 @@
-## Global
-[HOME](./home)
+## Global Wiki Pages
+- [HOME](./home)
+
 
 ## JP Wiki Pages
-
-## EN Wiki Pages
+- [ホーム](./ja/home)
