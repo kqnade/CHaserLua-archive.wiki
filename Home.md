@@ -67,9 +67,13 @@ If you have any questions or requests, please feel free to contact us.
 
 - [GitHub](https://github.com)
 
+### And Many More...
+
+Thanks to all the people who have contributed and helped make CHaserLua possible.
+
 ## Related Projects
 
-### Client Wrappers
+### Client
 
 - [Ruby (Most Popular/Official)](https://github.com/u16-kushiro-procon/CHaser)
 - [Python (Community)](https://github.com/yugu0202/WebCHaserConnect.py)
@@ -79,3 +83,4 @@ If you have any questions or requests, please feel free to contact us.
 ### Server
 
 - [WebCHaserver](https://github.com/yugu0202/WebCHaserver)
+- [CHaser Engine](https://github.com/riaf/chaser-engine)
