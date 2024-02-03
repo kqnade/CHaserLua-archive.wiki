@@ -1,4 +1,4 @@
-## Welcome to the CHaserLua wiki!
+# Welcome to the CHaserLua wiki!
 
 ![img](https://repository-images.githubusercontent.com/750882782/9f60ec60-80fb-41d8-a264-5dcb2da1ea78)
 

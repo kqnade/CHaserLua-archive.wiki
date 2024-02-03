@@ -1,3 +1,5 @@
+# Credits, Thanks, and Related Projects
+
 ## Special Thanks
 
 ### U16 Kushiro Programming Contest Held by Kushiro OSS
@@ -32,7 +34,6 @@ Thanks to all the people who have contributed and helped make CHaserLua possible
 - [JavaScript (Community/[Not Working])](https://github.com/kqnade/CHavaScript)
 - [Deno (Official)](https://github.com/u16-kushiro-procon/chaser-client-deno)
 - [C# (Community)](https://github.com/noko1024/CSharpChaser)
-
 
 ### Server
 
