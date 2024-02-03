@@ -17,7 +17,7 @@ In Kushiro, Hokkaido, Japan, there is an annual event called "U-16 Kushiro Progr
 ## What is CHaserLua?
 
 CHaserLua is a Lua wrapper for CHaser. It is a library that allows you to write CHaser programs in Lua.  
-CHaserLua is a library that allows you to write CHaser programs in Lua.  
+CHaserLua is designed to be easy to use and easy to learn, and is suitable for beginners and students.
 
 ## Why we use Lua?
 
